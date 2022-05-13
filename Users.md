@@ -2,8 +2,8 @@
 > Example: GET `/api/user/1` returns
 ***
 > {
->     "user_id": 1,
->     "username": "fscotter0",
+>>     "user_id": 1,
+>>    "username": "fscotter0",
 >     "password": "Nd5gaGEcB",
 >     "first_name": "Don",
 >     "last_name": "Scotter",
