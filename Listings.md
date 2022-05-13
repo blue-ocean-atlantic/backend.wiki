@@ -2,25 +2,25 @@
 Returns the listing information of the given listing id, and also some information of the listing creator (referred to as "donor")  
 Example: GET `/api/listings/active/90` returns  
 > {  
->     "listing_id": 1,  
->     "donor_id": 90,  
->     "receiver_id": 27,  
->     "type": "swap",  
->     "title": "Caprice",  
->     "description": "Quisque id justo sit amet sapien dignissim vestibulum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Nulla dapibus dolor vel est. Donec odio justo, sollicitudin ut, suscipit a, feugiat et, eros.",  
->     "category": "Nunc nisl.",  
->     "condition": "Donec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue.",  
->     "available_date": "2021-05-11T06:24:05.000Z",  
->     "images_urls": [  
->         "http://dummyimage.com/249x100.png/5fa2dd/ffffff"  
->     ],  
->     "zipcode": "92648",  
->     "longitude": -118.0127534,  
->     "latitude": 33.6781963,  
->     "completed": false,  
->     "completed_time": null,  
->     "createdAt": "2022-05-13T15:54:19.832Z",  
->     "donor": [  
+>>     "listing_id": 1,  
+>>     "donor_id": 90,  
+>>     "receiver_id": 27,  
+>>     "type": "swap",  
+>>     "title": "Caprice",  
+>>     "description": "Quisque id justo sit amet sapien dignissim vestibulum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Nulla dapibus dolor vel est. Donec odio justo, sollicitudin ut, suscipit a, feugiat et, eros.",  
+>>     "category": "Nunc nisl.",  
+>>     "condition": "Donec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue.",  
+>>     "available_date": "2021-05-11T06:24:05.000Z",  
+>>     "images_urls": [  
+>>         "http://dummyimage.com/249x100.png/5fa2dd/ffffff"  
+>>     ],  
+>>     "zipcode": "92648",  
+>>     "longitude": -118.0127534,  
+>>     "latitude": 33.6781963,  
+>>     "completed": false,  
+>>     "completed_time": null,  
+>>     "createdAt": "2022-05-13T15:54:19.832Z",  
+>>     "donor": [  
 >>         {  
 >>             "user_id": 90,  
 >>             "username": "ptolomei2h",  
@@ -31,7 +31,7 @@ Example: GET `/api/listings/active/90` returns
 >>             "photo_url": "https://randomuser.me/api/portraits/women/43.jpg",  
 >>             "ratings": [2,2]  
 >>         }  
->     ]  
+>>     ]  
 > }  
 
 
