@@ -24,3 +24,4 @@ Please provide the following information with the specified field names in the h
 >     email,  
 >     zipcode  
 > }  
+If successful, a response with status code 201 and the new user info json object will be returned
