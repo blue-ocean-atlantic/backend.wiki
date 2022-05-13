@@ -35,8 +35,8 @@ Update user information of user_id. Please provide the following updated informa
 >     last_name,  
 >     username,  
 >     email,  
->     zipcode,
->     photo_url,
->     biography
+>     zipcode,  
+>     photo_url,  
+>     biography  
 > }  
 If successful, the new updated user info json object will be returned
