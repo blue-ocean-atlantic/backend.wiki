@@ -28,6 +28,7 @@ If successful, a response with status code 201 and the new user info json object
 ***
 
 * ## PUT /api/user/:user_id
+Example: `PUT /api/user/1`  
 Update user information of user_id. Please provide the following updated information with the specified field names in the http post request body:  
 > {  
 >     first_name,  
