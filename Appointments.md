@@ -12,7 +12,7 @@ If successful, a response with status code 201 and the new appointment info json
 
 * ## GET /api/appointments/user/:user_id
 Given a user id, returns user's appointments (both as donor and receiver)  
-Example: GET `/api/appointments/user/1` returns  
+Example: GET `/api/appointments/user/90` returns  
 > [
 > >     {
 > >         "appointment_id": 1,
