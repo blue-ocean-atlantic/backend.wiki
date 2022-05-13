@@ -1,4 +1,15 @@
 * ## GET /api/user/:id
-> 
+> Example: GET `/api/user/1` returns
+> {
+>     "user_id": 1,
+>     "username": "fscotter0",
+>     "password": "Nd5gaGEcB",
+>     "first_name": "Don",
+>     "last_name": "Scotter",
+>     "zipcode": "60604",
+>     "email": "fscotter0@netlog.com",
+>     "photo_url": "https://randomuser.me/api/portraits/men/38.jpg",
+>     "ratings": [3, 4, 5],
+> }
 * ## POST /DJKHSKDJHS/
 > DGSKAJDGKJASDH
