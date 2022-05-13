@@ -1,9 +1,11 @@
 * ## GET /api/user/:id
 > Example: GET `/api/user/1` returns
 >> {
->>>    "user_id": 1,
->>>>    "username": "fscotter0",
->>>    "first_name": "Don",
+>>    "user_id": 1,  
+
+>>    "username": "fscotter0",  
+
+>>    "first_name": "Don",
 >>    "last_name": "Scotter",
 >>    "zipcode": "60604",
 >>    "email": "fscotter0@netlog.com",
