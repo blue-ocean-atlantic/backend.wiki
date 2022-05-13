@@ -1,6 +1,6 @@
 * ## GET api/listings/active/:donor_id  
-Returns the active listings of current user (user_id passed as donor_id)
-> Example: GET `/api/listings/active/90` returns
+Returns the active listings of current user (user_id passed as donor_id)  
+Example: GET `/api/listings/active/90` returns
 >[  
 >>     {  
 >>>         "listing_id": 1,  
