@@ -1,4 +1,4 @@
-* ## GET api/listing/:id 
+* ## GET /api/listing/:id 
 Returns the listing information of the given listing id, and also some information of the listing creator (referred to as "donor")  
 Example: GET `/api/listings/active/90` returns  
 > {  
@@ -37,7 +37,7 @@ Example: GET `/api/listings/active/90` returns
 
 ***
 
-* ## GET api/listings/active/:donor_id  
+* ## GET /api/listings/active/:donor_id  
 Returns the active listings of current user (user_id passed as donor_id)  
 Example: GET `/api/listings/active/90` returns
 >[  
@@ -55,7 +55,7 @@ Example: GET `/api/listings/active/90` returns
 
 ***
 
-* ## GET api/listings/completed/:donor_id  
+* ## GET /api/listings/completed/:donor_id  
 Returns the completed listings of current user (user_id passed as donor_id)  
 Example: GET `/api/listings/completed/90` returns
 >[  
@@ -73,7 +73,7 @@ Example: GET `/api/listings/completed/90` returns
 
 ***
 
-* ## GET api/listings/received/:donor_id  
+* ## GET /api/listings/received/:donor_id  
 Returns the completed listings of current user where user is the receipient in the listing (user_id passed as receiver_id)  
 Example: GET `/api/listings/received/90` returns
 >[  
