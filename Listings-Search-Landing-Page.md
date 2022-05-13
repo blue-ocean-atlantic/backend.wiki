@@ -1,4 +1,5 @@
-# GET /api/listings/?zipcode=&query=&radius=&count=&latitude=&longitude
+# GET /api/listings/
+GET /api/listings/?zipcode=&query=&radius=&count=&latitude=&longitude  
 Returns the listings search given parameters provided by the query string, search results sorted by distance 
 
 Query strings:
