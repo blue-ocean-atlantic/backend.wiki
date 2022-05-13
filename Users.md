@@ -2,7 +2,7 @@
 > Example: GET `/api/user/1` returns
 >> {
 >>>    "user_id": 1,
->>>    "username": "fscotter0",
+>>>>    "username": "fscotter0",
 >>>    "first_name": "Don",
 >>    "last_name": "Scotter",
 >>    "zipcode": "60604",
