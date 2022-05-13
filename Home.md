@@ -5,5 +5,6 @@ API URL: `http://34.227.225.243`
 API Routes by category:
 * Users
 * Listings
+* Listings search (for landing and search page)
 * Appointments
 
