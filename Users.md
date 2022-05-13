@@ -15,7 +15,7 @@
 ***
 
 * ## POST /api/user/
-Please provide the following information with the specified field names in the http post request body:  
+Create a new user. Please provide the following information with the specified field names in the http post request body:  
 > {  
 >     first_name,  
 >     last_name,  
