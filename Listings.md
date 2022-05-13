@@ -94,7 +94,7 @@ Example: GET `/api/listings/received/90` returns
 * ## POST /api/listing/
 Please provide the following information with the specified field names in the http post request body:  
 > {  
->     donor_id,  
+>     donor_id, - the user id of the listing creator
 >     type,  
 >     title,  
 >     description,  
