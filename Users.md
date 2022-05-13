@@ -1,4 +1,5 @@
 * ## GET /api/user/:id
+> Given a user id, returns user information
 > Example: GET `/api/user/1` returns
 >>{  
 >>>    "user_id": 1,  
@@ -10,5 +11,3 @@
 >>>    "photo_url": "https://randomuser.me/api/portraits/men/38.jpg",  
 >>>    "ratings": [3, 4, 5]  
 >>}  
-* ## POST /DJKHSKDJHS/
-> DGSKAJDGKJASDH
