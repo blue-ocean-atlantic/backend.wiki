@@ -1,6 +1,6 @@
 # GET /api/listings/
 GET /api/listings/?zipcode=&query=&radius=&count=&latitude=&longitude  
-Returns the listings search given parameters provided by the query string, search results sorted by distance 
+Returns the listings search given parameters provided by the url query parameters, search results sorted by distance 
 
 Query strings:
 * zipcode - location focus point - required 
