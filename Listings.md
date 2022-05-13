@@ -90,3 +90,21 @@ Example: GET `/api/listings/received/90` returns
 >]
 
 ***
+
+* ## POST /api/listing/
+Please provide the following information with the specified field names in the http post request body:  
+> {  
+>     donor_id,  
+>     type,  
+>     title,  
+>     description,  
+>     available_date,  
+>     zipcode,  
+>     images_urls, - optional  
+>     longitude, - optional  
+>     latitude, - optional  
+>     category, - optional  
+>     condition - optional  
+> }  
+If successful, a response with status code 201 and the new listing info json object will be returned
+
