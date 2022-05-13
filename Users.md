@@ -11,3 +11,16 @@
 >>>    "photo_url": "https://randomuser.me/api/portraits/men/38.jpg",  
 >>>    "ratings": [3, 4, 5]  
 >>}  
+
+***
+
+* ## POST /api/user/
+Please provide the following information with the specified field names in the http post request body:  
+> {  
+>     first_name,  
+>     last_name,  
+>     username,  
+>     password,  
+>     email,  
+>     zipcode  
+> }  
