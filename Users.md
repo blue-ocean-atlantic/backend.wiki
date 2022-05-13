@@ -1,4 +1,4 @@
-* GET /api/user
-> jdksjgfkjsf
-* POST /DJKHSKDJHS/
+* ## GET /api/user/:id
+> 
+* ## POST /DJKHSKDJHS/
 > DGSKAJDGKJASDH
