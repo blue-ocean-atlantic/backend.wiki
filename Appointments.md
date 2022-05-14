@@ -4,7 +4,7 @@ Create a new appointment. Please provide the following information with the spec
 >>    donor_id, - listing creator  
 >>    receiver_id,  - user interested in doing the deal  
 >>    listing_id, - the listing of interest  
->>    time  - appointment time  
+>>    time - appointment time  
 > }    
 
 If successful, a response with status code 201 and the new appointment info json object will be returned
